@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>世界のコーヒー豆をあなたに - Cafe Beans</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <div class="logo"></div>
+                <span class="brand-name">Cafe Beans</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">ホーム</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#features" class="nav-link">特徴</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#pricing" class="nav-link">料金プラン</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">お問い合わせ</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">世界のコーヒー豆をあなたに</h1>
+            <p class="hero-subtitle">自分好みのコーヒーを手軽に楽しむ</p>
+            <button class="cta-button">今すぐ始める</button>
+        </div>
+        <div class="hero-decoration">
+            <div class="coffee-bean"></div>
+            <div class="coffee-bean"></div>
+            <div class="coffee-bean"></div>
+        </div>
+    </section>
+
+    <!-- 機能紹介セクション -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">私たちの特徴</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 class="feature-title">厳選されたコーヒー豆</h3>
+                    <p class="feature-description">世界各地から厳選された高品質なコーヒー豆を提供します。産地の特徴を活かした味わいをお楽しみください。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3 class="feature-title">こだわりの焙煎</h3>
+                    <p class="feature-description">プロの焙煎士が豆の特性に合わせて最適な焙煎方法を選択。香りと味わいを最大限に引き出します。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3 class="feature-title">多様な抽出方法</h3>
+                    <p class="feature-description">ドリップ、エスプレッソ、コールドブリューなど、様々な抽出方法でコーヒーの魅力を引き出します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- コーヒー豆の種類セクション -->
+    <section class="coffee-types">
+        <div class="container">
+            <h2 class="section-title">世界の主要なコーヒー豆</h2>
+            <div class="coffee-grid">
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>コロンビア</h3>
+                    <p>バランスの取れた酸味と甘みが特徴の高品質なコーヒー豆</p>
+                </div>
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>エチオピア</h3>
+                    <p>フルーティーな香りと複雑な味わいが魅力のコーヒーの故郷</p>
+                </div>
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>ジャマイカ</h3>
+                    <p>稀少で高級なブルーマウンテンで知られる最高級コーヒー</p>
+                </div>
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <i class="fas fa-volcano"></i>
+                    </div>
+                    <h3>ハワイ</h3>
+                    <p>火山性土壌で育ったコナコーヒーの独特な風味</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 料金プランセクション -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">焙煎度合い別プラン</h2>
+            <p class="pricing-description">お好みの焙煎度合いでコーヒー豆をお届けします</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">ライトロースト</h3>
+                        <div class="roast-level light-roast">浅煎り</div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">2,480</span>
+                            <span class="period">/月</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 酸味が豊かでフルーティー</li>
+                        <li><i class="fas fa-check"></i> 月2回の配送</li>
+                        <li><i class="fas fa-check"></i> 抽出ガイド付き</li>
+                        <li><i class="fas fa-check"></i> エチオピア・コロンビア豆</li>
+                    </ul>
+                    <button class="pricing-button">プランを選択</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">シナモンロースト</h3>
+                        <div class="roast-level cinnamon-roast">浅煎り</div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">2,680</span>
+                            <span class="period">/月</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 軽やかな酸味と甘み</li>
+                        <li><i class="fas fa-check"></i> 月2回の配送</li>
+                        <li><i class="fas fa-check"></i> 抽出ガイド付き</li>
+                        <li><i class="fas fa-check"></i> ケニア・グアテマラ豆</li>
+                    </ul>
+                    <button class="pricing-button">プランを選択</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">人気</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">ミディアムロースト</h3>
+                        <div class="roast-level medium-roast">中煎り</div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">2,980</span>
+                            <span class="period">/月</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> バランスの取れた味わい</li>
+                        <li><i class="fas fa-check"></i> 月3回の配送</li>
+                        <li><i class="fas fa-check"></i> カスタム焙煎対応</li>
+                        <li><i class="fas fa-check"></i> 全産地から選択可能</li>
+                    </ul>
+                    <button class="pricing-button">プランを選択</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">ハイロースト</h3>
+                        <div class="roast-level high-roast">中深煎り</div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">3,280</span>
+                            <span class="period">/月</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> コクと香りが豊か</li>
+                        <li><i class="fas fa-check"></i> 月3回の配送</li>
+                        <li><i class="fas fa-check"></i> 専用アプリアクセス</li>
+                        <li><i class="fas fa-check"></i> ブレンド豆も選択可能</li>
+                    </ul>
+                    <button class="pricing-button">プランを選択</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">シティロースト</h3>
+                        <div class="roast-level city-roast">深煎り</div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">3,580</span>
+                            <span class="period">/月</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 深いコクと苦味</li>
+                        <li><i class="fas fa-check"></i> 月4回の配送</li>
+                        <li><i class="fas fa-check"></i> 限定豆の優先配送</li>
+                        <li><i class="fas fa-check"></i> 1対1のコンサルティング</li>
+                    </ul>
+                    <button class="pricing-button">プランを選択</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">フレンチロースト</h3>
+                        <div class="roast-level french-roast">深煎り</div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">3,880</span>
+                            <span class="period">/月</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 最も深い焙煎で香り豊か</li>
+                        <li><i class="fas fa-check"></i> 月4回の配送</li>
+                        <li><i class="fas fa-check"></i> 特別イベント招待</li>
+                        <li><i class="fas fa-check"></i> プレミアム豆のみ</li>
+                    </ul>
+                    <button class="pricing-button">プランを選択</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 豆別おすすめ抽出方法セクション -->
+    <section class="extraction-methods">
+        <div class="container">
+            <h2 class="section-title">豆別おすすめ抽出方法</h2>
+            <p class="section-description">各コーヒー豆の特性に合わせた最適な抽出方法をご紹介します</p>
+            <div class="extraction-grid">
+                <div class="extraction-card">
+                    <div class="coffee-bean-info">
+                        <div class="bean-image">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <h3 class="bean-name">コロンビア</h3>
+                        <div class="roast-level medium-roast">中煎り</div>
+                    </div>
+                    <div class="extraction-details">
+                        <h4 class="method-title">おすすめ抽出方法</h4>
+                        <div class="method-list">
+                            <div class="method-item">
+                                <i class="fas fa-tint"></i>
+                                <span>ドリップコーヒー</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-coffee"></i>
+                                <span>フレンチプレス</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>コールドブリュー</span>
+                            </div>
+                        </div>
+                        <div class="extraction-tips">
+                            <h5>抽出のコツ</h5>
+                            <ul>
+                                <li>お湯の温度：90-92℃</li>
+                                <li>抽出時間：3-4分</li>
+                                <li>粉の粗さ：中細挽き</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="extraction-card">
+                    <div class="coffee-bean-info">
+                        <div class="bean-image">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <h3 class="bean-name">エチオピア</h3>
+                        <div class="roast-level light-roast">浅煎り</div>
+                    </div>
+                    <div class="extraction-details">
+                        <h4 class="method-title">おすすめ抽出方法</h4>
+                        <div class="method-list">
+                            <div class="method-item">
+                                <i class="fas fa-tint"></i>
+                                <span>ドリップコーヒー</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-wine-glass"></i>
+                                <span>V60</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>コールドブリュー</span>
+                            </div>
+                        </div>
+                        <div class="extraction-tips">
+                            <h5>抽出のコツ</h5>
+                            <ul>
+                                <li>お湯の温度：88-90℃</li>
+                                <li>抽出時間：2.5-3分</li>
+                                <li>粉の粗さ：中細挽き</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="extraction-card">
+                    <div class="coffee-bean-info">
+                        <div class="bean-image">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="bean-name">ジャマイカ</h3>
+                        <div class="roast-level high-roast">中深煎り</div>
+                    </div>
+                    <div class="extraction-details">
+                        <h4 class="method-title">おすすめ抽出方法</h4>
+                        <div class="method-list">
+                            <div class="method-item">
+                                <i class="fas fa-coffee"></i>
+                                <span>フレンチプレス</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-tint"></i>
+                                <span>ドリップコーヒー</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-fire"></i>
+                                <span>エスプレッソ</span>
+                            </div>
+                        </div>
+                        <div class="extraction-tips">
+                            <h5>抽出のコツ</h5>
+                            <ul>
+                                <li>お湯の温度：92-94℃</li>
+                                <li>抽出時間：4-5分</li>
+                                <li>粉の粗さ：中挽き</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="extraction-card">
+                    <div class="coffee-bean-info">
+                        <div class="bean-image">
+                            <i class="fas fa-volcano"></i>
+                        </div>
+                        <h3 class="bean-name">ハワイ</h3>
+                        <div class="roast-level medium-roast">中煎り</div>
+                    </div>
+                    <div class="extraction-details">
+                        <h4 class="method-title">おすすめ抽出方法</h4>
+                        <div class="method-list">
+                            <div class="method-item">
+                                <i class="fas fa-tint"></i>
+                                <span>ドリップコーヒー</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-wine-glass"></i>
+                                <span>V60</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-coffee"></i>
+                                <span>フレンチプレス</span>
+                            </div>
+                        </div>
+                        <div class="extraction-tips">
+                            <h5>抽出のコツ</h5>
+                            <ul>
+                                <li>お湯の温度：90-92℃</li>
+                                <li>抽出時間：3-4分</li>
+                                <li>粉の粗さ：中細挽き</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="extraction-card">
+                    <div class="coffee-bean-info">
+                        <div class="bean-image">
+                            <i class="fas fa-globe-africa"></i>
+                        </div>
+                        <h3 class="bean-name">ケニア</h3>
+                        <div class="roast-level cinnamon-roast">浅煎り</div>
+                    </div>
+                    <div class="extraction-details">
+                        <h4 class="method-title">おすすめ抽出方法</h4>
+                        <div class="method-list">
+                            <div class="method-item">
+                                <i class="fas fa-wine-glass"></i>
+                                <span>V60</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-tint"></i>
+                                <span>ドリップコーヒー</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-thermometer-half"></i>
+                                <span>コールドブリュー</span>
+                            </div>
+                        </div>
+                        <div class="extraction-tips">
+                            <h5>抽出のコツ</h5>
+                            <ul>
+                                <li>お湯の温度：88-90℃</li>
+                                <li>抽出時間：2.5-3分</li>
+                                <li>粉の粗さ：中細挽き</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="extraction-card">
+                    <div class="coffee-bean-info">
+                        <div class="bean-image">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <h3 class="bean-name">グアテマラ</h3>
+                        <div class="roast-level city-roast">深煎り</div>
+                    </div>
+                    <div class="extraction-details">
+                        <h4 class="method-title">おすすめ抽出方法</h4>
+                        <div class="method-list">
+                            <div class="method-item">
+                                <i class="fas fa-fire"></i>
+                                <span>エスプレッソ</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-coffee"></i>
+                                <span>フレンチプレス</span>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-tint"></i>
+                                <span>ドリップコーヒー</span>
+                            </div>
+                        </div>
+                        <div class="extraction-tips">
+                            <h5>抽出のコツ</h5>
+                            <ul>
+                                <li>お湯の温度：94-96℃</li>
+                                <li>抽出時間：4-5分</li>
+                                <li>粉の粗さ：中挽き</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">お問い合わせ</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>お気軽にお問い合わせください</h3>
+                    <p>コーヒーに関するご質問やご相談がございましたら、お気軽にお問い合わせください。</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@cafebeans.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>03-1234-5678</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>東京都渋谷区恵比寿1-2-3</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">お名前</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">メールアドレス</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">件名</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">メッセージ</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">送信する</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <div class="footer-logo"></div>
+                        <span class="footer-brand-name">Cafe Beans</span>
+                    </div>
+                    <p class="footer-description">世界のコーヒー豆をあなたにお届けします。</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">メニュー</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">ホーム</a></li>
+                        <li><a href="#features">特徴</a></li>
+                        <li><a href="#pricing">料金プラン</a></li>
+                        <li><a href="#contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">フォローする</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cafe Beans. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- スクロールトップボタン -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
